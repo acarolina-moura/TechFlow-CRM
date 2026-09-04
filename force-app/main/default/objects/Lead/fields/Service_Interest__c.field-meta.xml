@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Service_Interest__c</fullName>
+    <label>Service Interest</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Salesforce Implementation</fullName>
+                <default>false</default>
+                <label>Salesforce Implementation</label>
+            </value>
+            <value>
+                <fullName>Salesforce Development</fullName>
+                <default>false</default>
+                <label>Salesforce Development</label>
+            </value>
+            <value>
+                <fullName>Integration Services</fullName>
+                <default>false</default>
+                <label>Integration Services</label>
+            </value>
+            <value>
+                <fullName>Support &amp; Maintenance</fullName>
+                <default>false</default>
+                <label>Support &amp; Maintenance</label>
+            </value>
+            <value>
+                <fullName>Training</fullName>
+                <default>false</default>
+                <label>Training</label>
+            </value>
+            <value>
+                <fullName>Multiple Services</fullName>
+                <default>false</default>
+                <label>Multiple Services</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
