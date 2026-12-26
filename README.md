@@ -1,10 +1,18 @@
-# TechFlow CRM
+# TechFlow Consulting
 
-A Salesforce CRM project built to develop and showcase my skills as I transition into the Salesforce Developer ecosystem.
+A Salesforce CRM project built to develop and showcase my skills into  Salesforce Developer ecosystem.
+
+**TechFlow Consulting** is a fictional Salesforce consultancy that provides:
+
+* Salesforce Implementation
+* Salesforce Development
+* Integration Services
+* Support & Maintenance
+* Training
+
+The CRM will support the company's sales process from lead qualification to opportunity management, products, quotes and customer onboarding.
 
 ##  About the Project
-
-I'm currently building my career in the Salesforce ecosystem as a developer.
 
 I created **TechFlow CRM** as a hands-on project to strengthen my Salesforce development skills and document my progress throughout the development process.
 
@@ -18,26 +26,11 @@ Through this project, I aim to develop and demonstrate skills in:
 * Salesforce Flow and Screen Flow
 * Apex development and business logic
 * Lightning Web Components (LWC)
-* Visualforce
 * SOQL
 * Reports and Dashboards
 * Salesforce automation
 * Testing and deployment
 * Git and GitHub
-
-The project also gives me an opportunity to apply and improve concepts that I encountered during my Salesforce internship.
-
-## Business Scenario
-
-**TechFlow Consulting** is a fictional Salesforce consultancy that provides:
-
-* Salesforce Implementation
-* Salesforce Development
-* Integration Services
-* Support & Maintenance
-* Training
-
-The CRM will support the company's sales process from lead qualification to opportunity management, products, quotes and customer onboarding.
 
 ## 🔄 Business Logic
 
@@ -120,5 +113,5 @@ force-app/
 
 **Status:** 🚧 In Development
 
-This repository documents the development journey of the TechFlow CRM project.
+This repository documents the development journey of the TechFlow Consulting project.
 
